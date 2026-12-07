@@ -12,6 +12,15 @@ The goal is to be a **translation guide** between mental models. If you already 
 | `kotlin/`     | Kotlin + Jetpack Compose (Android, Gradle) |
 | `typescript/` | React Native + TypeScript (Expo)       |
 
+## The series
+
+The texts are written in Portuguese and published on Notion:
+
+1. [Comparativo técnico: SwiftUI (Swift), Jetpack Compose (Kotlin) e React Native (TypeScript)](https://app.notion.com/p/3f3302a4c0a080ab9e72e7e997f012e1)
+2. [Componentes e styling: React Native, SwiftUI e Jetpack Compose](https://app.notion.com/p/3f4302a4c0a080d88d22fb1b4b635bc5)
+3. [Chamadas de API: camada de serviço e paginação em React Native, SwiftUI e Jetpack Compose](https://app.notion.com/p/401302a4c0a08063ba7ef254ea1509c1)
+4. [Navegação: pilha, abas e parâmetros em React Native, SwiftUI e Jetpack Compose](https://app.notion.com/p/415302a4c0a0808d98c2c91fde38757f)
+
 ## Who this is for
 
 - iOS or Android developers who want to learn React Native without starting from scratch.
